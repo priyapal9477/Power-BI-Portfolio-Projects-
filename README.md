@@ -2,7 +2,7 @@
 
 Welcome to my Power BI portfolio! Below are two end to end interactive dashboards created to analyze customer retention, revenue , and subscription behavior.
 
-1.Bank Customer Churn Analysis Dashboard 
+#1. Bank Customers Churn Analysis Dashboard
 # Objective : To analyze bank customer demographics, account balances, product usage, and tenure to identify the key drivers behind customer churn(attrition).
 # Tool Used : Microsoft Power BI Desktop 
 # key Insight : 
@@ -12,7 +12,7 @@ Welcome to my Power BI portfolio! Below are two end to end interactive dashboard
   drill down into high-risk customer segments.
 
 
-2.Subscription Cohort & Retention Analysis Dashboard 
+#2.Subscription Cohort & Retention Analysis Dashboard 
 
 # Objective: To evaluate subscriber growth , payment status, billing intervals (monthly vs. yearly), and revenue performance for a subscription-based streaming service .
 # Toos: Microsoft Power BI Desktop
